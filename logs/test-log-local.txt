@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/comp5700-project
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 29 items
+
+tests/test_comparator.py::test_load_yaml_inputs PASSED                   [  3%]
+tests/test_comparator.py::test_load_yaml_inputs_rejects_bad_input PASSED [  6%]
+tests/test_comparator.py::test_compare_element_names PASSED              [ 10%]
+tests/test_comparator.py::test_compare_element_names_no_difference PASSED [ 13%]
+tests/test_comparator.py::test_compare_element_requirements PASSED       [ 17%]
+tests/test_comparator.py::test_compare_element_requirements_no_difference PASSED [ 20%]
+tests/test_executor.py::test_load_difference_files PASSED                [ 24%]
+tests/test_executor.py::test_load_difference_files_no_diff PASSED        [ 27%]
+tests/test_executor.py::test_determine_rules_maps_to_hadolint PASSED     [ 31%]
+tests/test_executor.py::test_determine_rules_no_differences PASSED       [ 34%]
+tests/test_executor.py::test_determine_rules_no_mapping PASSED           [ 37%]
+tests/test_executor.py::test_run_hadolint_all_rules PASSED               [ 41%]
+tests/test_executor.py::test_run_hadolint_selected_rules PASSED          [ 44%]
+tests/test_executor.py::test_write_results_csv PASSED                    [ 48%]
+tests/test_executor.py::test_write_results_csv_empty_keeps_headers PASSED [ 51%]
+tests/test_executor.py::test_find_hadolint_returns_absolute_path PASSED  [ 55%]
+tests/test_extractor.py::test_validate_input_documents PASSED            [ 58%]
+tests/test_extractor.py::test_build_zero_shot_prompt PASSED              [ 62%]
+tests/test_extractor.py::test_build_few_shot_prompt PASSED               [ 65%]
+tests/test_extractor.py::test_build_chain_of_thought_prompt PASSED       [ 68%]
+tests/test_extractor.py::test_identify_kdes_uses_each_prompt PASSED      [ 72%]
+tests/test_extractor.py::test_read_recommendations PASSED                [ 75%]
+tests/test_extractor.py::test_identify_kdes_falls_back_when_output_unparseable PASSED [ 79%]
+tests/test_extractor.py::test_collect_llm_outputs PASSED                 [ 82%]
+tests/test_extractor.py::test_run_extractor_end_to_end PASSED            [ 86%]
+tests/test_extractor.py::test_prompt_md_matches_code PASSED              [ 89%]
+tests/test_extractor.py::test_run_extractor_reuses_cache PASSED          [ 93%]
+tests/test_main.py::test_pipeline_end_to_end_with_yaml PASSED            [ 96%]
+tests/test_main.py::test_main_reports_missing_zip PASSED                 [100%]
+
+============================== 29 passed in 0.26s ==============================
