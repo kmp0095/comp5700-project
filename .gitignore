@@ -11,3 +11,8 @@ dockerfiles.zip
 dockerfiles/
 .pytest_cache/
 .kde-cache/
+<<<<<<< HEAD
+=======
+bin/
+*.spec
+>>>>>>> c3fbe7f4f09f069c3517b4a12873d68880c11d3a

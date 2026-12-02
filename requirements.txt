@@ -2,7 +2,11 @@
 pandas==3.0.5
 PyYAML==6.0.3
 pypdf==6.17.0
+<<<<<<< HEAD
 # LLM (Task-1)
+=======
+# LLM (Task-1). Replace with the versions you actually installed: pip freeze | grep -iE "^(torch|transformers|accelerate)=="
+>>>>>>> c3fbe7f4f09f069c3517b4a12873d68880c11d3a
 torch==2.15.0
 transformers==5.25.0
 accelerate==1.16.0
