@@ -7,13 +7,8 @@ matching [Hadolint](https://github.com/hadolint/hadolint) rules on a set of Dock
 
 | Name | Banner ID | University email |
 |------|-----------|------------------|
-<<<<<<< HEAD
 | William Henry  | 904119626| wlh0025@auburn.edu |
 | Kaitlyn Porterfield | 904173087 | kmp0095@auburn.edu |
-=======
-| Kaitlyn Porterfield | 904183087 | kmp0095@auburn.edu |
-| William Henry | 904119626 | wlh0025@auburn.edu |
->>>>>>> c3fbe7f4f09f069c3517b4a12873d68880c11d3a
 
 **LLM used for Task-1:** Gemma-3-1B (`google/gemma-3-1b-it`, via Hugging Face `transformers`).
 
@@ -80,12 +75,9 @@ python build_binary.py
 ```
 
 If `bin/hadolint` exists it is bundled into the binary. The binary must be built on the OS it will run on.
-<<<<<<< HEAD
 
 ## Generative AI disclosure
 
 The author(s) would like to acknowledge the use of Claude, a language model developed by Anthropic, in the
 preparation of this assignment. Claude was used to help write and test the Task-2, Task-3 and Task-4 code and a draft of
 the Task-1 code, and to write this README.
-=======
->>>>>>> c3fbe7f4f09f069c3517b4a12873d68880c11d3a
