@@ -75,9 +75,3 @@ python build_binary.py
 ```
 
 If `bin/hadolint` exists it is bundled into the binary. The binary must be built on the OS it will run on.
-
-## Generative AI disclosure
-
-The author(s) would like to acknowledge the use of Claude, a language model developed by Anthropic, in the
-preparation of this assignment. Claude was used to help write and test the Task-2, Task-3 and Task-4 code and a draft of
-the Task-1 code, and to write this README.
