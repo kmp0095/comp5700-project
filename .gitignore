@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+comp5700-venv/
+build/
+dist/
+*.spec.bak
+outputs/
+data/*.pdf
+dockerfiles.zip
+dockerfiles/
+.pytest_cache/
+.kde-cache/
+bin/
+*.spec
