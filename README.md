@@ -8,7 +8,7 @@ matching [Hadolint](https://github.com/hadolint/hadolint) rules on a set of Dock
 | Name | Banner ID | University email |
 |------|-----------|------------------|
 | Kaitlyn Porterfield | 904183087 | kmp0095@auburn.edu |
-| _TODO: member 2_ | _TODO_ | _TODO_@auburn.edu |
+| William Henry | 904119626 | wlh0025@auburn.edu |
 
 **LLM used for Task-1:** Gemma-3-1B (`google/gemma-3-1b-it`, via Hugging Face `transformers`).
 
